@@ -400,6 +400,19 @@
           "12h": "12-hour (AM/PM)",
           "24h": "24-hour"
         }
+      },
+      "weather_icon": {
+        "name": "Weather icon",
+        "state": {
+          "cloudy": "cloudy",
+          "heavy_rain": "heavy rain",
+          "heavy_snow": "heavy snow",
+          "light_rain": "light rain",
+          "light_snow": "light snow",
+          "none": "none",
+          "overcast": "overcast",
+          "sunny": "sunny"
+        }
       }
     },
     "sensor": {
